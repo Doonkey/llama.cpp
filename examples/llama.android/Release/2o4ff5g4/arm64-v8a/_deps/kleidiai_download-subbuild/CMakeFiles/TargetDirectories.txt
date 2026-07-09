@@ -1,0 +1,3 @@
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/kleidiai_download-subbuild/CMakeFiles/kleidiai_download-populate.dir
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/kleidiai_download-subbuild/CMakeFiles/edit_cache.dir
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/kleidiai_download-subbuild/CMakeFiles/rebuild_cache.dir

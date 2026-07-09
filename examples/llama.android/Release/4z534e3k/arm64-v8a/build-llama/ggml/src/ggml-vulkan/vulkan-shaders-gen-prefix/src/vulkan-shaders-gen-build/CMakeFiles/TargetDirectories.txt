@@ -1,0 +1,7 @@
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-build/CMakeFiles/vulkan-shaders-gen.dir
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-build/CMakeFiles/edit_cache.dir
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-build/CMakeFiles/rebuild_cache.dir
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-build/CMakeFiles/list_install_components.dir
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-build/CMakeFiles/install.dir
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-build/CMakeFiles/install/local.dir
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/build-llama/ggml/src/ggml-vulkan/vulkan-shaders-gen-prefix/src/vulkan-shaders-gen-build/CMakeFiles/install/strip.dir

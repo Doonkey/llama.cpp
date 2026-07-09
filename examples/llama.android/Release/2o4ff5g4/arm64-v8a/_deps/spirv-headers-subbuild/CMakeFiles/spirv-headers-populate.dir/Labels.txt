@@ -1,0 +1,14 @@
+# Target labels
+ spirv-headers-populate
+# Source files and their labels
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/CMakeFiles/spirv-headers-populate
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/CMakeFiles/spirv-headers-populate.rule
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/CMakeFiles/spirv-headers-populate-complete.rule
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-build.rule
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-configure.rule
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-download.rule
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-install.rule
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-mkdir.rule
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-patch.rule
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-test.rule
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-update.rule

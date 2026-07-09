@@ -1,0 +1,1465 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "bin/libggml-cpu-android_armv9.0_1.so"
+		}
+	],
+	"backtrace" : 4,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"ggml_add_backend_library",
+			"ggml_add_cpu_backend_variant_impl",
+			"ggml_add_cpu_backend_variant",
+			"install",
+			"target_link_libraries",
+			"ggml_add_cpu_backend_features",
+			"target_compile_options",
+			"target_compile_definitions",
+			"add_compile_definitions",
+			"include_directories",
+			"target_include_directories",
+			"add_compile_options",
+			"target_compile_features",
+			"target_sources",
+			"set_source_files_properties"
+		],
+		"files" : 
+		[
+			"E:/AndroidProject/BetaProject/llama.cpp/ggml/src/CMakeLists.txt",
+			"E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 422,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 366,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 27,
+				"parent" : 2
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 267,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 275,
+				"parent" : 3
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 283,
+				"parent" : 3
+			},
+			{
+				"command" : 6,
+				"file" : 1,
+				"line" : 213,
+				"parent" : 2
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 17,
+				"parent" : 7
+			},
+			{
+				"command" : 7,
+				"file" : 1,
+				"line" : 712,
+				"parent" : 2
+			},
+			{
+				"command" : 8,
+				"file" : 0,
+				"line" : 287,
+				"parent" : 3
+			},
+			{
+				"command" : 8,
+				"file" : 0,
+				"line" : 270,
+				"parent" : 3
+			},
+			{
+				"command" : 8,
+				"file" : 0,
+				"line" : 288,
+				"parent" : 3
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 4,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 418,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 366,
+				"parent" : 14
+			},
+			{
+				"command" : 9,
+				"file" : 1,
+				"line" : 622,
+				"parent" : 15
+			},
+			{
+				"command" : 8,
+				"file" : 1,
+				"line" : 575,
+				"parent" : 2
+			},
+			{
+				"command" : 8,
+				"file" : 1,
+				"line" : 713,
+				"parent" : 2
+			},
+			{
+				"command" : 8,
+				"file" : 1,
+				"line" : 76,
+				"parent" : 2
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 154,
+				"parent" : 0
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 148,
+				"parent" : 0
+			},
+			{
+				"command" : 10,
+				"file" : 1,
+				"line" : 632,
+				"parent" : 15
+			},
+			{
+				"command" : 11,
+				"file" : 0,
+				"line" : 284,
+				"parent" : 3
+			},
+			{
+				"command" : 11,
+				"file" : 1,
+				"line" : 58,
+				"parent" : 2
+			},
+			{
+				"command" : 12,
+				"file" : 0,
+				"line" : 49,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 1,
+				"line" : 77,
+				"parent" : 2
+			},
+			{
+				"command" : 13,
+				"file" : 1,
+				"line" : 57,
+				"parent" : 2
+			},
+			{
+				"command" : 14,
+				"file" : 1,
+				"line" : 711,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 424,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 366,
+				"parent" : 29
+			},
+			{
+				"command" : 15,
+				"file" : 1,
+				"line" : 706,
+				"parent" : 30
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O3 -DNDEBUG  -fPIC"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wshadow"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wstrict-prototypes"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wpointer-arith"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wmissing-prototypes"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Werror=implicit-int"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Werror=implicit-function-declaration"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wall"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wextra"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wpedantic"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wcast-qual"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wno-unused-function"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wunreachable-code-break"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wunreachable-code-return"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wdouble-promotion"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-march=armv8.6-a+dotprod+fp16+i8mm+sve2"
+				},
+				{
+					"backtrace" : 26,
+					"fragment" : "-fopenmp=libomp"
+				},
+				{
+					"fragment" : "-std=gnu11"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 10,
+					"define" : "GGML_BACKEND_BUILD"
+				},
+				{
+					"backtrace" : 11,
+					"define" : "GGML_BACKEND_DL"
+				},
+				{
+					"backtrace" : 12,
+					"define" : "GGML_BACKEND_SHARED"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "GGML_SCHED_MAX_COPIES=4"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "GGML_SHARED"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "GGML_USE_CPU_KLEIDIAI"
+				},
+				{
+					"backtrace" : 17,
+					"define" : "GGML_USE_CPU_REPACK"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_DOTPROD"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_FP16_VECTOR_ARITHMETIC"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_MATMUL_INT8"
+				},
+				{
+					"backtrace" : 19,
+					"define" : "GGML_USE_OPENMP"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_SVE2"
+				},
+				{
+					"backtrace" : 20,
+					"define" : "_GNU_SOURCE"
+				},
+				{
+					"backtrace" : 21,
+					"define" : "_XOPEN_SOURCE=600"
+				},
+				{
+					"define" : "ggml_cpu_android_armv9_0_1_EXPORTS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qai8dxp_qsi8cxp"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_fp32_bf16p_bf16p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_f16p_qsi4c32p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/pack"
+				},
+				{
+					"backtrace" : 23,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/.."
+				},
+				{
+					"backtrace" : 24,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/."
+				},
+				{
+					"backtrace" : 24,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/../include"
+				}
+			],
+			"language" : "C",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					27
+				],
+				"standard" : "11"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				6,
+				25
+			],
+			"sysroot" : 
+			{
+				"path" : "D:/Android/androidSdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+			}
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -O3 -DNDEBUG  -fPIC"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wmissing-declarations"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wmissing-noreturn"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wall"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wextra"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wpedantic"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wcast-qual"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wno-unused-function"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wunreachable-code-break"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wunreachable-code-return"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wmissing-prototypes"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wextra-semi"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-march=armv8.6-a+dotprod+fp16+i8mm+sve2"
+				},
+				{
+					"backtrace" : 26,
+					"fragment" : "-fopenmp=libomp"
+				},
+				{
+					"fragment" : "-std=gnu++17"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 10,
+					"define" : "GGML_BACKEND_BUILD"
+				},
+				{
+					"backtrace" : 11,
+					"define" : "GGML_BACKEND_DL"
+				},
+				{
+					"backtrace" : 12,
+					"define" : "GGML_BACKEND_SHARED"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "GGML_SCHED_MAX_COPIES=4"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "GGML_SHARED"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "GGML_USE_CPU_KLEIDIAI"
+				},
+				{
+					"backtrace" : 17,
+					"define" : "GGML_USE_CPU_REPACK"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_DOTPROD"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_FP16_VECTOR_ARITHMETIC"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_MATMUL_INT8"
+				},
+				{
+					"backtrace" : 19,
+					"define" : "GGML_USE_OPENMP"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_SVE2"
+				},
+				{
+					"backtrace" : 20,
+					"define" : "_GNU_SOURCE"
+				},
+				{
+					"backtrace" : 21,
+					"define" : "_XOPEN_SOURCE=600"
+				},
+				{
+					"define" : "ggml_cpu_android_armv9_0_1_EXPORTS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qai8dxp_qsi8cxp"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_fp32_bf16p_bf16p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_f16p_qsi4c32p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/pack"
+				},
+				{
+					"backtrace" : 23,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/.."
+				},
+				{
+					"backtrace" : 24,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/."
+				},
+				{
+					"backtrace" : 24,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/../include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					27
+				],
+				"standard" : "17"
+			},
+			"sourceIndexes" : 
+			[
+				1,
+				2,
+				4,
+				8,
+				10,
+				12,
+				17,
+				19,
+				22,
+				24,
+				26,
+				27,
+				28
+			],
+			"sysroot" : 
+			{
+				"path" : "D:/Android/androidSdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+			}
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O3 -DNDEBUG  -fPIC"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wshadow"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wstrict-prototypes"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wpointer-arith"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wmissing-prototypes"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Werror=implicit-int"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Werror=implicit-function-declaration"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wall"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wextra"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wpedantic"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wcast-qual"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wno-unused-function"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wunreachable-code-break"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wunreachable-code-return"
+				},
+				{
+					"backtrace" : 25,
+					"fragment" : "-Wdouble-promotion"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-march=armv8.6-a+dotprod+fp16+i8mm+sve2"
+				},
+				{
+					"backtrace" : 26,
+					"fragment" : "-fopenmp=libomp"
+				},
+				{
+					"fragment" : "-std=gnu11"
+				},
+				{
+					"backtrace" : 31,
+					"fragment" : "-fno-tree-vectorize -march=armv9.2-a+dotprod+fp16+sve+i8mm+sve2+sme+sve+sve2+sme2+fp16"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 10,
+					"define" : "GGML_BACKEND_BUILD"
+				},
+				{
+					"backtrace" : 11,
+					"define" : "GGML_BACKEND_DL"
+				},
+				{
+					"backtrace" : 12,
+					"define" : "GGML_BACKEND_SHARED"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "GGML_SCHED_MAX_COPIES=4"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "GGML_SHARED"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "GGML_USE_CPU_KLEIDIAI"
+				},
+				{
+					"backtrace" : 17,
+					"define" : "GGML_USE_CPU_REPACK"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_DOTPROD"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_FP16_VECTOR_ARITHMETIC"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_MATMUL_INT8"
+				},
+				{
+					"backtrace" : 19,
+					"define" : "GGML_USE_OPENMP"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_SVE2"
+				},
+				{
+					"backtrace" : 20,
+					"define" : "_GNU_SOURCE"
+				},
+				{
+					"backtrace" : 21,
+					"define" : "_XOPEN_SOURCE=600"
+				},
+				{
+					"define" : "ggml_cpu_android_armv9_0_1_EXPORTS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qai8dxp_qsi8cxp"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_fp32_bf16p_bf16p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_f16p_qsi4c32p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/pack"
+				},
+				{
+					"backtrace" : 23,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/.."
+				},
+				{
+					"backtrace" : 24,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/."
+				},
+				{
+					"backtrace" : 24,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/../include"
+				}
+			],
+			"language" : "C",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					27
+				],
+				"standard" : "11"
+			},
+			"sourceIndexes" : 
+			[
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				48,
+				50
+			],
+			"sysroot" : 
+			{
+				"path" : "D:/Android/androidSdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+			}
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -O3 -DNDEBUG  -fPIC"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-march=armv8.6-a+dotprod+fp16+i8mm+sve2"
+				},
+				{
+					"backtrace" : 31,
+					"fragment" : "-fno-tree-vectorize -march=armv9.2-a+dotprod+fp16+sve+i8mm+sve2+sme+sve+sve2+sme2+fp16"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 10,
+					"define" : "GGML_BACKEND_BUILD"
+				},
+				{
+					"backtrace" : 11,
+					"define" : "GGML_BACKEND_DL"
+				},
+				{
+					"backtrace" : 12,
+					"define" : "GGML_BACKEND_SHARED"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "GGML_SCHED_MAX_COPIES=4"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "GGML_SHARED"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "GGML_USE_CPU_KLEIDIAI"
+				},
+				{
+					"backtrace" : 17,
+					"define" : "GGML_USE_CPU_REPACK"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_DOTPROD"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_FP16_VECTOR_ARITHMETIC"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_MATMUL_INT8"
+				},
+				{
+					"backtrace" : 19,
+					"define" : "GGML_USE_OPENMP"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "GGML_USE_SVE2"
+				},
+				{
+					"backtrace" : 20,
+					"define" : "_GNU_SOURCE"
+				},
+				{
+					"backtrace" : 21,
+					"define" : "_XOPEN_SOURCE=600"
+				},
+				{
+					"define" : "ggml_cpu_android_armv9_0_1_EXPORTS"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qai8dxp_qsi8cxp"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_fp32_bf16p_bf16p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_f16p_qsi4c32p"
+				},
+				{
+					"backtrace" : 22,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/pack"
+				},
+				{
+					"backtrace" : 23,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/.."
+				},
+				{
+					"backtrace" : 24,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/."
+				},
+				{
+					"backtrace" : 24,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu"
+				},
+				{
+					"backtrace" : 6,
+					"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/../include"
+				}
+			],
+			"language" : "ASM",
+			"sourceIndexes" : 
+			[
+				46,
+				47,
+				49
+			],
+			"sysroot" : 
+			{
+				"path" : "D:/Android/androidSdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+			}
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 6,
+			"id" : "ggml-base::@23533c6d68a59d54598d"
+		},
+		{
+			"backtrace" : 8,
+			"id" : "ggml-cpu-android_armv9.0_1-feats::@23533c6d68a59d54598d"
+		}
+	],
+	"id" : "ggml-cpu-android_armv9.0_1::@23533c6d68a59d54598d",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 5,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "C:/Program Files (x86)/ai-chat"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--no-undefined-version -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments  -Wl,--gc-sections",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "bin\\libggml-base.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "D:\\Android\\androidSdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\lib\\clang\\18\\lib\\linux\\aarch64\\libomp.so",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "-latomic -lm",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX",
+		"sysroot" : 
+		{
+			"path" : "D:/Android/androidSdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+		}
+	},
+	"name" : "ggml-cpu-android_armv9.0_1",
+	"nameOnDisk" : "libggml-cpu-android_armv9.0_1.so",
+	"paths" : 
+	{
+		"build" : "build-llama/ggml/src",
+		"source" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				4,
+				6,
+				8,
+				10,
+				12,
+				17,
+				19,
+				22,
+				24,
+				25,
+				26,
+				27,
+				28,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				48,
+				50
+			]
+		},
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				3,
+				5,
+				7,
+				9,
+				11,
+				13,
+				14,
+				15,
+				16,
+				18,
+				20,
+				21,
+				23,
+				29,
+				30
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				46,
+				47,
+				49
+			]
+		},
+		{
+			"name" : "Object Libraries",
+			"sourceIndexes" : 
+			[
+				51
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 0,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/ggml-cpu.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/ggml-cpu.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/repack.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/repack.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/hbm.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/hbm.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 0,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/quants.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/quants.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/traits.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/traits.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/amx/amx.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/amx/amx.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/amx/mmq.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/amx/mmq.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/ggml-cpu-impl.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/common.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/binary-ops.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/binary-ops.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/unary-ops.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/unary-ops.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/simd-mappings.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/vec.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/vec.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/ops.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/ops.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 0,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/arch/arm/quants.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/arch/arm/repack.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/kleidiai/kleidiai.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 1,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/kleidiai/kernels.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/kleidiai/kleidiai.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu/kleidiai/kernels.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/pack/kai_lhs_quant_pack_qsi8d32p_f32.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/pack/kai_lhs_quant_pack_qsi8d32p4x8sb_f32_neon.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/pack/kai_rhs_pack_nxk_qsi4c32ps1s0scalef16_qsu4c32s16s0_neon.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/pack/kai_lhs_quant_pack_qsi8d32p_f32_neon.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/pack/kai_rhs_pack_nxk_qsi4c32pscalef16_qsu4c32s16s0.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/pack/kai_lhs_quant_pack_qai8dxp_f32.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/pack/kai_rhs_pack_nxk_qsi8cxp_qsi8cx_neon.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p/kai_matmul_clamp_f32_qsi8d32p1x8_qsi4c32p4x8_1x4x32_neon_dotprod.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p/kai_matmul_clamp_f32_qsi8d32p1x4_qsi4c32p4x4_1x4_neon_dotprod.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p/kai_matmul_clamp_f32_qsi8d32p4x4_qsi4c32p4x4_16x4_neon_dotprod.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qai8dxp_qsi8cxp/kai_matmul_clamp_f32_qai8dxp4x4_qsi8cxp4x4_16x4_neon_dotprod.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qai8dxp_qsi8cxp/kai_matmul_clamp_f32_qai8dxp1x4_qsi8cxp4x4_1x4_neon_dotprod.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qai8dxp_qsi8cxp/kai_matmul_clamp_f32_qai8dxp1x8_qsi8cxp4x8_1x4_neon_dotprod.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p/kai_matmul_clamp_f32_qsi8d32p4x8_qsi4c32p4x8_16x4_neon_i8mm.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qai8dxp_qsi8cxp/kai_matmul_clamp_f32_qai8dxp4x8_qsi8cxp4x8_16x4_neon_i8mm.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 3,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/kai_common_sve_asm.S",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 3,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p/kai_matmul_clamp_f32_qsi8d32p1x8_qsi4c32p8x8_1x8_sve_dotprod_asm.S",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p/kai_matmul_clamp_f32_qsi8d32p1x8_qsi4c32p8x8_1x8_sve_dotprod.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 3,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p/kai_matmul_clamp_f32_qsi8d32p4x8_qsi4c32p8x8_16x8_sve_i8mm_asm.S",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 28,
+			"compileGroupIndex" : 2,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-src/kai/ukernels/matmul/matmul_clamp_f32_qsi8d32p_qsi4c32p/kai_matmul_clamp_f32_qsi8d32p4x8_qsi4c32p8x8_16x8_sve_i8mm.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 8,
+			"isGenerated" : true,
+			"path" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/build-llama/ggml/src/CMakeFiles/ggml-cpu-android_armv9.0_1-feats.dir/ggml-cpu/arch/arm/cpu-feats.cpp.o",
+			"sourceGroupIndex" : 3
+		}
+	],
+	"type" : "MODULE_LIBRARY"
+}

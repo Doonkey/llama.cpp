@@ -1,0 +1,5 @@
+# ninja log v5
+1	11193	8052676095137197	CMakeFiles/vulkan-shaders-gen.dir/vulkan-shaders-gen.cpp.obj	8b6c105e7a9201aa
+11209	11532	8052676098393578	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/bin/vulkan-shaders-gen.exe	5412d218df8bc8c
+3	13459	8052692617503820	CMakeFiles/vulkan-shaders-gen.dir/vulkan-shaders-gen.cpp.obj	8b6c105e7a9201aa
+13462	13735	8052692620180374	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/bin/vulkan-shaders-gen.exe	5412d218df8bc8c

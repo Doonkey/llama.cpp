@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/vulkanheaders-subbuild/CMakeFiles/vulkanheaders-populate"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/vulkanheaders-subbuild/CMakeFiles/vulkanheaders-populate.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/vulkanheaders-subbuild/CMakeFiles/vulkanheaders-populate-complete.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/vulkanheaders-subbuild/vulkanheaders-populate-prefix/src/vulkanheaders-populate-stamp/vulkanheaders-populate-build.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/vulkanheaders-subbuild/vulkanheaders-populate-prefix/src/vulkanheaders-populate-stamp/vulkanheaders-populate-configure.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/vulkanheaders-subbuild/vulkanheaders-populate-prefix/src/vulkanheaders-populate-stamp/vulkanheaders-populate-download.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/vulkanheaders-subbuild/vulkanheaders-populate-prefix/src/vulkanheaders-populate-stamp/vulkanheaders-populate-install.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/vulkanheaders-subbuild/vulkanheaders-populate-prefix/src/vulkanheaders-populate-stamp/vulkanheaders-populate-mkdir.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/vulkanheaders-subbuild/vulkanheaders-populate-prefix/src/vulkanheaders-populate-stamp/vulkanheaders-populate-patch.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/vulkanheaders-subbuild/vulkanheaders-populate-prefix/src/vulkanheaders-populate-stamp/vulkanheaders-populate-test.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/vulkanheaders-subbuild/vulkanheaders-populate-prefix/src/vulkanheaders-populate-stamp/vulkanheaders-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"vulkanheaders-populate"
+		],
+		"name" : "vulkanheaders-populate"
+	}
+}

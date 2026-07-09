@@ -1,0 +1,8 @@
+E:\AndroidProject\BetaProject\llama.cpp\CMakeLists.txt
+E:\AndroidProject\BetaProject\llama.cpp\common\CMakeLists.txt
+E:\AndroidProject\BetaProject\llama.cpp\examples\llama.android\lib\src\main\cpp\CMakeLists.txt
+E:\AndroidProject\BetaProject\llama.cpp\ggml\CMakeLists.txt
+E:\AndroidProject\BetaProject\llama.cpp\ggml\src\CMakeLists.txt
+E:\AndroidProject\BetaProject\llama.cpp\ggml\src\ggml-cpu\CMakeLists.txt
+E:\AndroidProject\BetaProject\llama.cpp\src\CMakeLists.txt
+E:\AndroidProject\BetaProject\llama.cpp\vendor\cpp-httplib\CMakeLists.txt

@@ -1,0 +1,29 @@
+                        -HE:\AndroidProject\BetaProject\llama.cpp\examples\llama.android\lib\src\main\cpp
+-DCMAKE_SYSTEM_NAME=Android
+-DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+-DCMAKE_SYSTEM_VERSION=28
+-DANDROID_PLATFORM=android-28
+-DANDROID_ABI=x86_64
+-DCMAKE_ANDROID_ARCH_ABI=x86_64
+-DANDROID_NDK=D:\Android\androidSdk\ndk\27.0.12077973
+-DCMAKE_ANDROID_NDK=D:\Android\androidSdk\ndk\27.0.12077973
+-DCMAKE_TOOLCHAIN_FILE=D:\Android\androidSdk\ndk\27.0.12077973\build\cmake\android.toolchain.cmake
+-DCMAKE_MAKE_PROGRAM=D:\Android\androidSdk\cmake\3.22.1\bin\ninja.exe
+-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=E:\AndroidProject\BetaProject\llama.cpp\examples\llama.android\lib\build\intermediates\cxx\Release\4z534e3k\obj\x86_64
+-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=E:\AndroidProject\BetaProject\llama.cpp\examples\llama.android\lib\build\intermediates\cxx\Release\4z534e3k\obj\x86_64
+-BE:\AndroidProject\BetaProject\llama.cpp\examples\llama.android\Release\4z534e3k\x86_64
+-GNinja
+-DCMAKE_BUILD_TYPE=Release
+-DCMAKE_MESSAGE_LOG_LEVEL=DEBUG
+-DCMAKE_VERBOSE_MAKEFILE=ON
+-DBUILD_SHARED_LIBS=ON
+-DLLAMA_BUILD_APP=OFF
+-DLLAMA_BUILD_COMMON=ON
+-DLLAMA_OPENSSL=OFF
+-DGGML_NATIVE=OFF
+-DGGML_BACKEND_DL=ON
+-DGGML_CPU_ALL_VARIANTS=ON
+-DGGML_LLAMAFILE=OFF
+-DVulkan_GLSLC_EXECUTABLE=D:\Android\androidSdk\ndk\27.0.12077973/shader-tools/windows-x86_64/glslc.exe
+                        Build command args: [-v]
+                        Version: 2

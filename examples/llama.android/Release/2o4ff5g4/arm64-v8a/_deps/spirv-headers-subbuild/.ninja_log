@@ -1,0 +1,21 @@
+# ninja log v5
+1	283	8052674843607357	spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-mkdir	d73be4ceacfb89a8
+1	283	8052674843607357	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-mkdir	d73be4ceacfb89a8
+284	5457	8052674895340318	spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-download	e46cd1d1300df8c3
+284	5457	8052674895340318	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-download	e46cd1d1300df8c3
+5469	5646	0	spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-update	12f0fa6fe9bdd41
+5469	5646	0	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-update	12f0fa6fe9bdd41
+5646	5734	8052674898066243	spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-patch	600f3654f9aad639
+5646	5734	8052674898066243	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-patch	600f3654f9aad639
+5734	5806	8052674898911971	spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-configure	a3d9bc055c60665d
+5734	5806	8052674898911971	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-configure	a3d9bc055c60665d
+5806	5881	8052674899660411	spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-build	df7ad926d8c38510
+5806	5881	8052674899660411	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-build	df7ad926d8c38510
+5881	5958	8052674900425383	spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-install	7efd7a358789d6e9
+5881	5958	8052674900425383	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-install	7efd7a358789d6e9
+5959	6036	8052674901188387	spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-test	1af0867c43926f20
+5959	6036	8052674901188387	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-test	1af0867c43926f20
+6036	6138	8052674902215466	CMakeFiles/spirv-headers-populate-complete	8f829af45ac35720
+6036	6138	8052674902215466	spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-done	8f829af45ac35720
+6036	6138	8052674902215466	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/CMakeFiles/spirv-headers-populate-complete	8f829af45ac35720
+6036	6138	8052674902215466	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/arm64-v8a/_deps/spirv-headers-subbuild/spirv-headers-populate-prefix/src/spirv-headers-populate-stamp/spirv-headers-populate-done	8f829af45ac35720

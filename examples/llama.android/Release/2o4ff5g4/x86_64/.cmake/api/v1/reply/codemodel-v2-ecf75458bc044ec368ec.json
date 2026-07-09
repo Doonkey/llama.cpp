@@ -1,0 +1,513 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "build-llama",
+					"childIndexes" : 
+					[
+						2,
+						5,
+						6,
+						7
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-build-llama-Release-493ae757d50a4348fd1d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "E:/AndroidProject/BetaProject/llama.cpp"
+				},
+				{
+					"build" : "build-llama/ggml",
+					"childIndexes" : 
+					[
+						3
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-build-llama.ggml-Release-3b3a247baa8578082f19.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 2,
+					"source" : "E:/AndroidProject/BetaProject/llama.cpp/ggml"
+				},
+				{
+					"build" : "build-llama/ggml/src",
+					"childIndexes" : 
+					[
+						4
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-build-llama.ggml.src-Release-5c848b0760fcb49e0c2d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 2,
+					"source" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src",
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31
+					]
+				},
+				{
+					"build" : "build-llama/ggml/src/ggml-cpu",
+					"jsonFile" : "directory-build-llama.ggml.src.ggml-cpu-Release-65e24e755d31d8f9a4b7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 3,
+					"projectIndex" : 2,
+					"source" : "E:/AndroidProject/BetaProject/llama.cpp/ggml/src/ggml-cpu"
+				},
+				{
+					"build" : "build-llama/src",
+					"jsonFile" : "directory-build-llama.src-Release-269ce211de8c0df39a6d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "E:/AndroidProject/BetaProject/llama.cpp/src",
+					"targetIndexes" : 
+					[
+						32
+					]
+				},
+				{
+					"build" : "build-llama/common",
+					"jsonFile" : "directory-build-llama.common-Release-b6760081598cdb8b0612.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "E:/AndroidProject/BetaProject/llama.cpp/common",
+					"targetIndexes" : 
+					[
+						33,
+						34
+					]
+				},
+				{
+					"build" : "build-llama/vendor/cpp-httplib",
+					"jsonFile" : "directory-build-llama.vendor.cpp-httplib-Release-f8da818d2c48a3939424.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "E:/AndroidProject/BetaProject/llama.cpp/vendor/cpp-httplib",
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ai-chat",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"childIndexes" : 
+					[
+						2
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						5,
+						6,
+						7
+					],
+					"name" : "llama.cpp",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						32,
+						33,
+						34
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2,
+						3,
+						4
+					],
+					"name" : "ggml",
+					"parentIndex" : 1,
+					"targetIndexes" : 
+					[
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22,
+						23,
+						24,
+						25,
+						26,
+						27,
+						28,
+						29,
+						30,
+						31
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ai-chat::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ai-chat-Release-3ed297a35546b4d7543e.json",
+					"name" : "ai-chat",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 7,
+					"id" : "cpp-httplib::@e1f36686b082eccf6cbc",
+					"jsonFile" : "target-cpp-httplib-Release-d1893ab09650071a305f.json",
+					"name" : "cpp-httplib",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-Release-659915e08dcc9731cf0d.json",
+					"name" : "ggml",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-base::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-base-Release-84351b23456ea6764593.json",
+					"name" : "ggml-base",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-alderlake::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-alderlake-Release-7fe15e50811892ad2679.json",
+					"name" : "ggml-cpu-alderlake",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-alderlake-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-alderlake-feats-Release-6d3b6900df5343faa9f0.json",
+					"name" : "ggml-cpu-alderlake-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-cannonlake::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-cannonlake-Release-6a391f1194e3d29c7451.json",
+					"name" : "ggml-cpu-cannonlake",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-cannonlake-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-cannonlake-feats-Release-d4531eaff72222ffc390.json",
+					"name" : "ggml-cpu-cannonlake-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-cascadelake::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-cascadelake-Release-901e1356d2b5463e6193.json",
+					"name" : "ggml-cpu-cascadelake",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-cascadelake-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-cascadelake-feats-Release-acb341ffc790c4878dcf.json",
+					"name" : "ggml-cpu-cascadelake-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-cooperlake::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-cooperlake-Release-ab12ac30079c5a499a7a.json",
+					"name" : "ggml-cpu-cooperlake",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-cooperlake-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-cooperlake-feats-Release-cba2dd938205a3a7150d.json",
+					"name" : "ggml-cpu-cooperlake-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-haswell::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-haswell-Release-fae59dc503086cd8f3f7.json",
+					"name" : "ggml-cpu-haswell",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-haswell-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-haswell-feats-Release-0ae71535122ff6464ebe.json",
+					"name" : "ggml-cpu-haswell-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-icelake::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-icelake-Release-8e80eb7c437ef14dd5dd.json",
+					"name" : "ggml-cpu-icelake",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-icelake-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-icelake-feats-Release-815b53998d6a55d7cf4e.json",
+					"name" : "ggml-cpu-icelake-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-ivybridge::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-ivybridge-Release-1c82c83bb4c48ff205c4.json",
+					"name" : "ggml-cpu-ivybridge",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-ivybridge-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-ivybridge-feats-Release-d3c5441592f88786deab.json",
+					"name" : "ggml-cpu-ivybridge-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-piledriver::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-piledriver-Release-3194dc0b737235b0dd59.json",
+					"name" : "ggml-cpu-piledriver",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-piledriver-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-piledriver-feats-Release-e8949bc33aac3007982f.json",
+					"name" : "ggml-cpu-piledriver-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-sandybridge::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-sandybridge-Release-89b40d406b980c238530.json",
+					"name" : "ggml-cpu-sandybridge",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-sandybridge-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-sandybridge-feats-Release-8fcb1f3640e9a51be4d8.json",
+					"name" : "ggml-cpu-sandybridge-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-sapphirerapids::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-sapphirerapids-Release-acc5b02bee4527f052ef.json",
+					"name" : "ggml-cpu-sapphirerapids",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-sapphirerapids-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-sapphirerapids-feats-Release-ea9c25951a1c1810f0b0.json",
+					"name" : "ggml-cpu-sapphirerapids-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-skylakex::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-skylakex-Release-6f52c03cd254662e1721.json",
+					"name" : "ggml-cpu-skylakex",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-skylakex-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-skylakex-feats-Release-8f51243f79b54ff7c0a6.json",
+					"name" : "ggml-cpu-skylakex-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-sse42::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-sse42-Release-5e27f7f44330e3cbcc38.json",
+					"name" : "ggml-cpu-sse42",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-sse42-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-sse42-feats-Release-6755913c42359f97e135.json",
+					"name" : "ggml-cpu-sse42-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-x64::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-x64-Release-7bd8280717543ebd639e.json",
+					"name" : "ggml-cpu-x64",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-x64-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-x64-feats-Release-4ebdc63adbb8536fa81f.json",
+					"name" : "ggml-cpu-x64-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-zen4::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-zen4-Release-0688ed20e302a520efa1.json",
+					"name" : "ggml-cpu-zen4",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ggml-cpu-zen4-feats::@23533c6d68a59d54598d",
+					"jsonFile" : "target-ggml-cpu-zen4-feats-Release-f7e61d629f9ed213cf31.json",
+					"name" : "ggml-cpu-zen4-feats",
+					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "llama::@b791850eb95f38641ccb",
+					"jsonFile" : "target-llama-Release-35380f644c57b0286a32.json",
+					"name" : "llama",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "llama-common::@8bf2afb4d8037c7b7d92",
+					"jsonFile" : "target-llama-common-Release-0ded41852bed604e9f23.json",
+					"name" : "llama-common",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 6,
+					"id" : "llama-common-base::@8bf2afb4d8037c7b7d92",
+					"jsonFile" : "target-llama-common-base-Release-1d5a314e7202285b3f9e.json",
+					"name" : "llama-common-base",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/2o4ff5g4/x86_64",
+		"source" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/src/main/cpp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

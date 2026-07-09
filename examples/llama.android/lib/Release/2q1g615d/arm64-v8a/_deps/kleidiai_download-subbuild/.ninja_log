@@ -1,0 +1,21 @@
+# ninja log v5
+0	5864	8051994634396686	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-mkdir	5982ef5443866a0f
+0	5864	8051994634396686	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-mkdir	5982ef5443866a0f
+5865	20234	8051994778002044	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-download	5132d187ece16955
+5865	20234	8051994778002044	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-download	5132d187ece16955
+20246	21819	8051994793408614	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-update	fb2e3fd1205e8394
+20246	21819	8051994793408614	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-update	fb2e3fd1205e8394
+21819	23054	8051994806154741	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-patch	82238336fb6e405c
+21819	23054	8051994806154741	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-patch	82238336fb6e405c
+23055	23801	8051994814798386	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-configure	bff540958b5baea
+23055	23801	8051994814798386	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-configure	bff540958b5baea
+23802	24097	8051994818120847	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-build	7e3bb6e86f73e3a
+23802	24097	8051994818120847	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-build	7e3bb6e86f73e3a
+24097	24330	8051994820500802	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-install	a87a5a6591b1b750
+24097	24330	8051994820500802	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-install	a87a5a6591b1b750
+24330	24722	8051994822763172	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-test	4a72f721d6f6703b
+24330	24722	8051994822763172	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-test	4a72f721d6f6703b
+24723	27608	8051994851191323	CMakeFiles/kleidiai_download-populate-complete	6d2c4742c2744f55
+24723	27608	8051994851191323	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-done	6d2c4742c2744f55
+24723	27608	8051994851191323	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/CMakeFiles/kleidiai_download-populate-complete	6d2c4742c2744f55
+24723	27608	8051994851191323	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-done	6d2c4742c2744f55

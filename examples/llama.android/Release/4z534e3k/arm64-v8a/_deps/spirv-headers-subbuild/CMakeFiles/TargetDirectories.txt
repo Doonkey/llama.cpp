@@ -1,0 +1,3 @@
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/spirv-headers-subbuild/CMakeFiles/spirv-headers-populate.dir
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/spirv-headers-subbuild/CMakeFiles/edit_cache.dir
+E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/spirv-headers-subbuild/CMakeFiles/rebuild_cache.dir

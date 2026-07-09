@@ -1,0 +1,299 @@
+{
+  "buildFiles": [
+    "E:\\AndroidProject\\BetaProject\\llama.cpp\\CMakeLists.txt",
+    "E:\\AndroidProject\\BetaProject\\llama.cpp\\common\\CMakeLists.txt",
+    "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\lib\\src\\main\\cpp\\CMakeLists.txt",
+    "E:\\AndroidProject\\BetaProject\\llama.cpp\\ggml\\CMakeLists.txt",
+    "E:\\AndroidProject\\BetaProject\\llama.cpp\\ggml\\src\\CMakeLists.txt",
+    "E:\\AndroidProject\\BetaProject\\llama.cpp\\ggml\\src\\ggml-cpu\\CMakeLists.txt",
+    "E:\\AndroidProject\\BetaProject\\llama.cpp\\src\\CMakeLists.txt",
+    "E:\\AndroidProject\\BetaProject\\llama.cpp\\vendor\\cpp-httplib\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "D:\\Android\\androidSdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-v",
+      "-C",
+      "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "D:\\Android\\androidSdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-v",
+    "-C",
+    "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "ai-chat::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ai-chat",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\lib\\build\\intermediates\\cxx\\Release\\4z534e3k\\obj\\x86_64\\libai-chat.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libllama-common.so",
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libllama.so",
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml.so",
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "cpp-httplib::@e1f36686b082eccf6cbc": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "cpp-httplib",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\build-llama\\vendor\\cpp-httplib\\libcpp-httplib.a"
+    },
+    "ggml::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-base::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-base",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so",
+      "runtimeFiles": []
+    },
+    "ggml-cpu-alderlake::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-alderlake",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-alderlake.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-alderlake-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-alderlake-feats"
+    },
+    "ggml-cpu-cannonlake::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-cannonlake",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-cannonlake.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-cannonlake-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-cannonlake-feats"
+    },
+    "ggml-cpu-cascadelake::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-cascadelake",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-cascadelake.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-cascadelake-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-cascadelake-feats"
+    },
+    "ggml-cpu-cooperlake::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-cooperlake",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-cooperlake.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-cooperlake-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-cooperlake-feats"
+    },
+    "ggml-cpu-haswell::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-haswell",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-haswell.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-haswell-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-haswell-feats"
+    },
+    "ggml-cpu-icelake::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-icelake",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-icelake.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-icelake-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-icelake-feats"
+    },
+    "ggml-cpu-ivybridge::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-ivybridge",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-ivybridge.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-ivybridge-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-ivybridge-feats"
+    },
+    "ggml-cpu-piledriver::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-piledriver",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-piledriver.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-piledriver-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-piledriver-feats"
+    },
+    "ggml-cpu-sandybridge::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-sandybridge",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-sandybridge.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-sandybridge-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-sandybridge-feats"
+    },
+    "ggml-cpu-sapphirerapids::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-sapphirerapids",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-sapphirerapids.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-sapphirerapids-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-sapphirerapids-feats"
+    },
+    "ggml-cpu-skylakex::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-skylakex",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-skylakex.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-skylakex-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-skylakex-feats"
+    },
+    "ggml-cpu-sse42::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-sse42",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-sse42.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-sse42-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-sse42-feats"
+    },
+    "ggml-cpu-x64::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-x64",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-x64.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-x64-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-x64-feats"
+    },
+    "ggml-cpu-zen4::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-zen4",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-cpu-zen4.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "ggml-cpu-zen4-feats::@23533c6d68a59d54598d": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "ggml-cpu-zen4-feats"
+    },
+    "llama::@b791850eb95f38641ccb": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "llama",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libllama.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml.so",
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "llama-common::@8bf2afb4d8037c7b7d92": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "llama-common",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libllama-common.so",
+      "runtimeFiles": [
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libllama.so",
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml.so",
+        "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\bin\\libggml-base.so"
+      ]
+    },
+    "llama-common-base::@8bf2afb4d8037c7b7d92": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "llama-common-base",
+      "output": "E:\\AndroidProject\\BetaProject\\llama.cpp\\examples\\llama.android\\Release\\4z534e3k\\x86_64\\build-llama\\common\\libllama-common-base.a"
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "D:\\Android\\androidSdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe",
+      "cppCompilerExecutable": "D:\\Android\\androidSdk\\ndk\\27.0.12077973\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

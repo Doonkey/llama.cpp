@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/CMakeFiles/kleidiai_download-populate"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/CMakeFiles/kleidiai_download-populate.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/CMakeFiles/kleidiai_download-populate-complete.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-build.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-configure.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-download.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-install.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-mkdir.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-patch.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-test.rule"
+		},
+		{
+			"file" : "E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/lib/Release/2q1g615d/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"kleidiai_download-populate"
+		],
+		"name" : "kleidiai_download-populate"
+	}
+}

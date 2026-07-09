@@ -1,0 +1,21 @@
+# ninja log v5
+1	283	8052694829703643	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-mkdir	5e95049818f314f6
+2504	2577	8052694852622471	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-update	2ff90fb6a5ae586f
+2644	2712	8052694853995331	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-configure	6e03518b06e9b8d7
+1	283	8052694829703643	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-mkdir	5e95049818f314f6
+284	2492	8052694851798485	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-download	2b9fb53ebebafc89
+2915	3013	8052694857009125	CMakeFiles/kleidiai_download-populate-complete	27c2b033e1c46557
+2577	2644	8052694853320768	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-patch	667bb68c8b67d679
+2712	2778	8052694854650657	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-build	8e7d59e69a9b8d8f
+2577	2644	8052694853320768	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-patch	667bb68c8b67d679
+284	2492	8052694851798485	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-download	2b9fb53ebebafc89
+2504	2577	8052694852622471	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-update	2ff90fb6a5ae586f
+2644	2712	8052694853995331	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-configure	6e03518b06e9b8d7
+2848	2915	8052694856021147	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-test	b5dd5b4072bd4656
+2712	2778	8052694854650657	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-build	8e7d59e69a9b8d8f
+2778	2847	8052694855338717	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-install	cd61116918a51e8a
+2778	2847	8052694855338717	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-install	cd61116918a51e8a
+2848	2915	8052694856021147	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-test	b5dd5b4072bd4656
+2915	3013	8052694857009125	kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-done	27c2b033e1c46557
+2915	3013	8052694857009125	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/kleidiai_download-subbuild/CMakeFiles/kleidiai_download-populate-complete	27c2b033e1c46557
+2915	3013	8052694857009125	E:/AndroidProject/BetaProject/llama.cpp/examples/llama.android/Release/4z534e3k/arm64-v8a/_deps/kleidiai_download-subbuild/kleidiai_download-populate-prefix/src/kleidiai_download-populate-stamp/kleidiai_download-populate-done	27c2b033e1c46557
