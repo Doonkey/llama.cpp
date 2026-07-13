@@ -41,7 +41,6 @@ android {
                 arguments += "-DGGML_BACKEND_DL=ON"
                 arguments += "-DGGML_CPU_ALL_VARIANTS=ON"
                 arguments += "-DGGML_LLAMAFILE=OFF"
-                arguments += "-DVulkan_GLSLC_EXECUTABLE=$glslcPath"
             }
         }
         aarMetadata {

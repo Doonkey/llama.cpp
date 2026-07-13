@@ -38,6 +38,8 @@ static llama_context                    * g_context;
 static llama_batch                        g_batch;
 static common_chat_templates_ptr          g_chat_templates;
 static common_sampler                   * g_sampler;
+static std::string g_grammar_str = "";
+static float g_temperature = 0.3f;
 
 extern "C"
 JNIEXPORT void JNICALL
@@ -105,21 +107,35 @@ static llama_context *init_context(llama_model *model, const int n_ctx = DEFAULT
     return context;
 }
 
-static common_sampler *new_sampler(float temp) {
+static common_sampler *new_sampler(float temp, const std::string &grammar_str = "") {
     common_params_sampling sparams;
     sparams.temp = temp;
+    if (!grammar_str.empty()) {
+        common_grammar commonGrammar;
+        commonGrammar.grammar = grammar_str;
+        sparams.grammar = commonGrammar;
+    }
     return common_sampler_init(g_model, sparams);
 }
 
 extern "C"
 JNIEXPORT jint JNICALL
-Java_com_arm_aichat_internal_InferenceEngineImpl_prepare(JNIEnv * /*env*/, jobject /*unused*/, jfloat temperature) {
+Java_com_arm_aichat_internal_InferenceEngineImpl_prepare(JNIEnv * env, jobject /*unused*/, jfloat temperature, jstring grammar) {
     auto *context = init_context(g_model);
     if (!context) { return 1; }
     g_context = context;
     g_batch = llama_batch_init(BATCH_SIZE, 0, 1);
     g_chat_templates = common_chat_templates_init(g_model, "");
-    g_sampler = new_sampler((float)temperature);
+
+    std::string grammar_str = "";
+    if (grammar != nullptr){
+        const auto *grammer_chars = env ->GetStringUTFChars(grammar, 0);
+        grammar_str = grammer_chars;
+        env->ReleaseStringUTFChars(grammar, grammer_chars);
+    }
+    g_grammar_str = grammar_str;
+    g_temperature = (float)temperature;
+    g_sampler = new_sampler((float)temperature, grammar_str);
     return 0;
 }
 
@@ -312,6 +328,10 @@ static void reset_short_term_states() {
     stop_generation_position = 0;
     cached_token_chars.clear();
     assistant_ss.str("");
+    if (g_sampler != nullptr){
+        common_sampler_free(g_sampler);
+        g_sampler = new_sampler(g_temperature, g_grammar_str);
+    }
 }
 
 static int decode_tokens_in_batches(

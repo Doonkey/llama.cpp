@@ -20,15 +20,42 @@ if(DEFINED ANDROID_ABI)
     if(ANDROID_ABI STREQUAL "arm64-v8a")
         set(GGML_SYSTEM_ARCH "ARM")
         set(GGML_CPU_KLEIDIAI ON)
-        set(GGML_VULKAN ON)
+        set(GGML_VULKAN OFF)
+        set(GGML_OPENCL ON)
         set(GGML_OPENMP ON)
     elseif(ANDROID_ABI STREQUAL "x86_64")
         set(GGML_SYSTEM_ARCH "x86")
         set(GGML_CPU_KLEIDIAI OFF)
+        set(GGML_VULKAN OFF)
+        set(GGML_OPENCL ON)
         set(GGML_OPENMP OFF)
     else()
         message(FATAL_ERROR "Unsupported ABI: ${ANDROID_ABI}")
     endif()
+endif()
+
+if(GGML_OPENCL)
+    include(FetchContent)
+
+    # Fetch OpenCL Headers from Khronos Group
+    FetchContent_Declare(
+        opencl_headers
+        URL https://github.com/KhronosGroup/OpenCL-Headers/archive/refs/tags/v2024.10.24.zip
+    )
+    FetchContent_MakeAvailable(opencl_headers)
+
+    # Fetch OpenCL ICD Loader from Khronos Group
+    FetchContent_Declare(
+        opencl_icd_loader
+        URL https://github.com/KhronosGroup/OpenCL-ICD-Loader/archive/refs/tags/v2024.10.24.zip
+    )
+    set(OPENCL_ICD_LOADER_BUILD_TESTING OFF CACHE BOOL "" FORCE)
+    set(OPENCL_ICD_LOADER_HEADERS_DIR "${opencl_headers_SOURCE_DIR}" CACHE PATH "" FORCE)
+    FetchContent_MakeAvailable(opencl_icd_loader)
+
+    # Direct find_package(OpenCL) to use the fetched headers and ICD Loader target
+    set(OpenCL_INCLUDE_DIR "${opencl_headers_SOURCE_DIR}" CACHE PATH "" FORCE)
+    set(OpenCL_LIBRARY OpenCL CACHE FILEPATH "" FORCE)
 endif()
 
 set(LLAMA_SRC ${CMAKE_CURRENT_LIST_DIR}/../../../../../../)

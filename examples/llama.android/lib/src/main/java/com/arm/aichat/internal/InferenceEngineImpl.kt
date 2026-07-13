@@ -86,7 +86,7 @@ internal class InferenceEngineImpl private constructor(
     private external fun load(modelPath: String, useGpu: Boolean): Int
 
     @FastNative
-    private external fun prepare(temperature: Float): Int
+    private external fun prepare(temperature: Float, grammar: String?): Int
 
     @FastNative
     private external fun systemInfo(): String
@@ -114,6 +114,7 @@ internal class InferenceEngineImpl private constructor(
     override val state: StateFlow<InferenceEngine.State> = _state.asStateFlow()
 
     private var _readyForSystemPrompt = false
+
     @Volatile
     private var _cancelGeneration = false
 
@@ -123,6 +124,12 @@ internal class InferenceEngineImpl private constructor(
     @OptIn(ExperimentalCoroutinesApi::class)
     private val llamaDispatcher = Dispatchers.IO.limitedParallelism(1)
     private val llamaScope = CoroutineScope(llamaDispatcher + SupervisorJob())
+    private val jsonGbnf = """
+    root ::= "{" ws "\"intent\"" ws ":" ws string "," ws "\"keywords\"" ws ":" ws stringlist "," ws "\"reply\"" ws ":" ws string "}"
+    string ::= "\"" [^"]* "\""
+    stringlist ::= "[" ws (string (ws "," ws string)*)? ws "]"
+    ws ::= [ \t\n]*
+    """.trimIndent()
 
     init {
         llamaScope.launch {
@@ -168,7 +175,7 @@ internal class InferenceEngineImpl private constructor(
                     // TODO-han.yin: find a better way to pass other error codes
                     if (it != 0) throw UnsupportedArchitectureException()
                 }
-                prepare(0.3f).let {
+                prepare(0.3f, jsonGbnf).let {
                     if (it != 0) throw IOException("Failed to prepare resources")
                 }
                 Log.i(TAG, "Model loaded!")
@@ -313,10 +320,13 @@ internal class InferenceEngineImpl private constructor(
         _cancelGeneration = true
         runBlocking(llamaDispatcher) {
             _readyForSystemPrompt = false
-            when(_state.value) {
+            when (_state.value) {
                 is InferenceEngine.State.Uninitialized -> {}
                 is InferenceEngine.State.Initialized -> shutdown()
-                else -> { unload(); shutdown() }
+                else -> {
+                    unload()
+                    shutdown()
+                }
             }
         }
         llamaScope.cancel()
